@@ -1,0 +1,114 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+header{
+   background-color: black;
+}
+.b{
+    width: 56px;
+   
+}   
+.container{
+   background-color: black;
+    width: 100%;
+    max-width: 1200px;
+    padding: 0 20px;
+   /* border: 2px solid red; */
+    margin: 0 auto;
+}
+
+nav{
+     display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.right{
+    display: flex;
+    gap: 20px;
+    /* align-items: center; */
+}
+
+.lang{
+    display: flex;
+    align-items: center;
+
+}
+.btn{
+    width: 100px;
+    padding: 15px;
+    background-color: rgb(255, 132, 0);
+}
+.header_text{
+    background-color: rgb(57, 54, 54);
+   
+}
+li{
+    color: white;
+    list-style: none;
+}
+ul{
+     display: flex;
+     justify-content: space-around;
+}
+a{
+    color: white;
+    text-decoration: none
+}.bac{
+    background-image: url(./026b441a88dfc0194633755f033f7f553dfded55.png);
+    height: 797px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+     justify-content: center;
+    align-items: center;
+}
+.card1{
+    background-color: orange;
+    width: 150px;
+    height: 50px;
+    text-align: center;
+    padding: 15px;
+     
+}
+.card2{
+    background-color: black;
+     width: 150px;
+    height: 50px;
+    text-align: center;
+    padding: 15px;
+    color: white;
+   
+}
+.card3{
+    background-color: rgba(255, 166, 0, 0.192);
+    width: 966px;
+    padding: 30px;
+    text-align: center;
+    margin-top: 31px;
+}
+.orab{
+    display: flex;
+    gap: 70px;
+     justify-content: center;
+}
+.otasi{
+    display: flex;
+    justify-content: center;
+}
+.h{
+    padding: 15px;
+}
+.imgotasi{
+    gap: 105px;
+    display: flex;
+}
+
+.langi {
+    display: flex;
+}
+   footer {
+    background-color: black;
+   }
